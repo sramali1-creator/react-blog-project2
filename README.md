@@ -2,8 +2,7 @@
 
 A React blog built with Vite and React Router that pulls posts, authors and comments from the JSONPlaceholder API, now with a login system managed by `useContext`.
 
-**Live app:** _add your Vercel URL here_
-
+**Live app:** https://rkreact-blog-project2.vercel.app/
 ## Demo accounts
 | Username | Password |
 |---|---|
